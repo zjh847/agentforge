@@ -1,7 +1,7 @@
 @php
     $currentPath = request()->path();
     $isHome = $currentPath === '' || $currentPath === '/';
-    $agentForgeRepositoryUrl = 'https://github.com/';
+    $agentForgeRepositoryUrl = 'https://github.com/zjh847/agentforge';
 @endphp
 
 <header class="af-header" data-af-header>

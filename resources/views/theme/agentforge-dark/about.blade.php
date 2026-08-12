@@ -2,7 +2,7 @@
     $pageTitle = '关于 AgentForge - '.$siteTitle;
     $pageDescription = 'AgentForge 是基于 GEOFlow（Apache-2.0）二次创建的 AI 智能体内容工厂演示项目，保留核心架构，重构品牌、主题与演示内容。';
     $pageKeywords = 'AgentForge,AI 智能体,GEO,内容工程,RAG,多站点分发,二次创建';
-    $agentForgeRepositoryUrl = 'https://github.com/';
+    $agentForgeRepositoryUrl = 'https://github.com/zjh847/agentforge';
     $originalProjectUrl = 'https://github.com/yaojingang/GEOFlow';
 @endphp
 
@@ -108,8 +108,9 @@
 
                 <h2 id="about-open-source">从开源仓库开始</h2>
                 <p>
-                    代码、部署文档与主题包都在仓库中。上传 GitHub 后，请把 README 与页脚中的仓库链接替换为实际地址，
-                    并保留对 GEOFlow 的版权与许可声明。
+                    代码、部署文档与主题包都已开源在
+                    <a href="{{ $agentForgeRepositoryUrl }}" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>。
+                    本项目保留对 GEOFlow 的版权与许可声明，改造均在 Apache-2.0 许可范围内完成。
                 </p>
             </div>
         </div>

@@ -3,7 +3,7 @@
   "tag": "v1.0.0",
   "release_date": "2026-08-12",
   "release_type": "initial",
-  "archive_url": "https://github.com/",
+  "archive_url": "https://github.com/zjh847/agentforge",
   "payload": {
     "title_zh": "AgentForge v1.0.0",
     "title_en": "AgentForge v1.0.0",
@@ -11,8 +11,8 @@
     "summary_en": "AgentForge 1.0.0: a secondary creation of GEOFlow with the agentforge-dark theme, Agent pipeline homepage narrative, and 50 demo articles.",
     "upgrade_tip_zh": "本仓库为演示项目，更新中心默认关闭，请以 GitHub 仓库发布为准。",
     "upgrade_tip_en": "This is a demo project with the update center disabled by default. Follow releases in the GitHub repository.",
-    "release_url": "https://github.com/",
-    "changelog_url_zh": "https://github.com/",
-    "changelog_url_en": "https://github.com/"
+    "release_url": "https://github.com/zjh847/agentforge",
+    "changelog_url_zh": "https://github.com/zjh847/agentforge",
+    "changelog_url_en": "https://github.com/zjh847/agentforge"
   }
 }

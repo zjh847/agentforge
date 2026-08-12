@@ -1,5 +1,5 @@
 @php
-    $agentForgeRepositoryUrl = 'https://github.com/';
+    $agentForgeRepositoryUrl = 'https://github.com/zjh847/agentforge';
     $originalProjectUrl = 'https://github.com/yaojingang/GEOFlow';
 @endphp
 

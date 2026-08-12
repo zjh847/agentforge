@@ -3,6 +3,8 @@
 > 基于 [GEOFlow](https://github.com/yaojingang/GEOFlow)（Apache-2.0）的**二次创建**项目：
 > 保留原项目核心架构，重构品牌、前台深色主题与演示内容，用于展示 AI 智能体内容生产流水线的完整产品化改造。
 
+> 仓库地址：**[zjh847/agentforge](https://github.com/zjh847/agentforge)**
+
 AgentForge 把「选题规划 → 知识召回 → 智能生成 → 审核发布 → 多端分发」组织成一条可运营的
 **Agent 内容流水线**：知识库与 RAG 提供依据，多模型完成生成，队列与任务系统负责调度，
 人工审核守住质量门，再通过 GEOFlow Agent / WordPress / 通用 API 分发给多个站点。
