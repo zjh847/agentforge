@@ -1,9 +1,9 @@
-name: geoflow-laravel
+name: agentforge
 
 services:
   postgres:
     image: ${PGVECTOR_IMAGE:-pgvector/pgvector:pg16}
-    container_name: geoflow-postgres
+    container_name: agentforge-postgres
     environment:
       POSTGRES_DB: ${DB_DATABASE:-geo_flow}
       POSTGRES_USER: ${DB_USERNAME:-geo_user}
@@ -21,30 +21,30 @@ services:
 
   redis:
     image: ${REDIS_IMAGE:-redis:7-alpine}
-    container_name: geoflow-redis
+    container_name: agentforge-redis
     ports:
       - "127.0.0.1:${REDIS_EXPOSE_PORT:-16379}:6379"
     restart: unless-stopped
 
   assets:
     image: ${NODE_IMAGE:-node:22-bookworm-slim}
-    container_name: geoflow-assets
+    container_name: agentforge-assets
     working_dir: /var/www/html
     command: ["sh", "-lc", "npm ci --include=dev --no-audit --no-fund && npm run build"]
     volumes:
       - ./:/var/www/html
-      - geoflow-node-modules:/var/www/html/node_modules
+      - agentforge-node-modules:/var/www/html/node_modules
     restart: "no"
 
   init:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-init
+    container_name: agentforge-init
     working_dir: /var/www/html
     env_file:
       - ./.env
@@ -62,14 +62,14 @@ services:
     restart: "no"
 
   app:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-app
+    container_name: agentforge-app
     working_dir: /var/www/html
     command: ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8080"]
     ports:
@@ -77,21 +77,19 @@ services:
     volumes:
       - ./:/var/www/html
     depends_on:
-      assets:
-        condition: service_completed_successfully
       init:
         condition: service_completed_successfully
     restart: unless-stopped
 
   queue:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-queue
+    container_name: agentforge-queue
     working_dir: /var/www/html
     command: ["php", "-d", "memory_limit=256M", "artisan", "queue:work", "redis", "--queue=geoflow,distribution,theme-replication,default", "--sleep=1", "--tries=1", "--timeout=660", "--memory=128", "--max-jobs=100", "--max-time=3600"]
     mem_limit: ${QUEUE_CONTAINER_MEMORY_LIMIT:-384m}
@@ -104,14 +102,14 @@ services:
     restart: unless-stopped
 
   knowledge-queue:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-knowledge-queue
+    container_name: agentforge-knowledge-queue
     working_dir: /var/www/html
     command: ["php", "-d", "memory_limit=160M", "artisan", "queue:work", "redis", "--queue=knowledge", "--sleep=1", "--tries=1", "--timeout=210", "--memory=128", "--max-jobs=20", "--max-time=1800"]
     mem_limit: ${KNOWLEDGE_QUEUE_CONTAINER_MEMORY_LIMIT:-256m}
@@ -124,14 +122,14 @@ services:
     restart: unless-stopped
 
   system-update-queue:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-system-update-queue
+    container_name: agentforge-system-update-queue
     working_dir: /var/www/html
     command: ["php", "-d", "memory_limit=256M", "artisan", "queue:work", "redis", "--queue=system-updates", "--sleep=1", "--tries=1", "--timeout=930", "--memory=256", "--max-jobs=10", "--max-time=3600"]
     mem_limit: ${SYSTEM_UPDATE_QUEUE_CONTAINER_MEMORY_LIMIT:-384m}
@@ -144,14 +142,14 @@ services:
     restart: unless-stopped
 
   scheduler:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-scheduler
+    container_name: agentforge-scheduler
     working_dir: /var/www/html
     command: ["php", "artisan", "schedule:work"]
     volumes:
@@ -162,14 +160,14 @@ services:
     restart: unless-stopped
 
   reverb:
-    image: geoflow-app:latest
+    image: agentforge-app:latest
     build:
       context: .
       dockerfile: docker/Dockerfile
       args:
         PHP_CLI_IMAGE: ${PHP_CLI_IMAGE:-php:8.4-cli-bookworm}
         COMPOSER_PACKAGIST_MIRROR: ${COMPOSER_PACKAGIST_MIRROR:-}
-    container_name: geoflow-reverb
+    container_name: agentforge-reverb
     working_dir: /var/www/html
     command: ["php", "artisan", "reverb:start", "--host=0.0.0.0", "--port=8080"]
     ports:
@@ -182,4 +180,4 @@ services:
     restart: unless-stopped
 
 volumes:
-  geoflow-node-modules:
+  agentforge-node-modules:
