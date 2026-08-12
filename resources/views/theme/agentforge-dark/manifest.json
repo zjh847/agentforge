@@ -1,0 +1,65 @@
+{
+    "id": "agentforge-dark",
+    "name": "AgentForge Dark — AI 智能体内容工厂",
+    "version": "1.0.0",
+    "description": "面向 AI 智能体内容平台的深色科技风主题：暗色系统 UI、青紫渐变强调色，首页内置 Agent 流水线叙事。基于 GEOFlow 的二次创建主题包，完整保留 GEOFlow 前端数据契约。",
+    "framework": "laravel",
+    "geoflow_contract": "site-theme-view-resolver",
+    "mode": "full_new_theme",
+    "session_state": "published",
+    "created_at": "2026-08-12T00:00:00+08:00",
+    "requires_admin_activation": false,
+    "variant_number": null,
+    "compatible_pages": [
+        "home",
+        "category",
+        "article",
+        "archive-index",
+        "archive-month",
+        "about"
+    ],
+    "compatible_modules": [
+        "hero",
+        "rich_text",
+        "image_band",
+        "metric_band",
+        "chart_band",
+        "feature_grid",
+        "article_collection",
+        "cta_band",
+        "lead_form",
+        "custom_html"
+    ],
+    "blade_templates": [
+        "layout",
+        "home",
+        "category",
+        "article",
+        "archive-index",
+        "archive-month",
+        "about",
+        "partials.header",
+        "partials.footer",
+        "partials.article-card",
+        "partials.pagination"
+    ],
+    "preview_routes": [
+        "/",
+        "/category/{slug}",
+        "/article/{slug}",
+        "/archive",
+        "/archive/{year}/{month}",
+        "/about"
+    ],
+    "reference_direction": [
+        "Linear",
+        "Stripe",
+        "Vercel"
+    ],
+    "notes": [
+        "基于 GEOFlow 的二次创建主题包，未复制任何品牌、素材或文案。",
+        "深色科技风与默认 21 号纯白企业主题在视觉上完全区分。",
+        "首页 Agent 流水线叙事使用主题静态文案与视图真实数据，未新增后端能力。",
+        "流程示意与演示数据均在页面中标注，避免虚构业务指标。"
+    ]
+}

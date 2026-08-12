@@ -1,0 +1,73 @@
+{
+    "theme": "agentforge-dark",
+    "description": "AgentForge 深色主题的可选首页模块导入包。全新安装默认无需导入即可展示内置流水线叙事；此包用于在后台首页模块中补充指标、图表与精选内容区块。导入前请在后台确认模块顺序与导入模式（replace / append）。",
+    "style": {
+        "accent_color": "#6366f1",
+        "background_color": "#0a0e14",
+        "surface_color": "#111827",
+        "text_color": "#e6edf7",
+        "muted_color": "#93a1b5",
+        "container_width": "wide",
+        "section_spacing": "normal",
+        "radius": "soft"
+    },
+    "modules": [
+        {
+            "type": "hero",
+            "layout": "split",
+            "enabled": true,
+            "sort_order": 10,
+            "title": "把 AI 智能体装进内容流水线",
+            "body": "AgentForge 是一个 AI 智能体内容工厂：知识库 RAG、多模型生成、任务编排、审核发布与多站点分发。",
+            "link_text": "浏览内容洞察",
+            "link_url": "/archive"
+        },
+        {
+            "type": "metric_band",
+            "layout": "grid",
+            "enabled": true,
+            "sort_order": 20,
+            "title": "流水线关键数据",
+            "subtitle": "以下数值为演示文案，真实数据以页面标注为准",
+            "body": "5 个阶段|流水线阶段|/about\n3 类模型接口|模型接入|/about\n4 类分发通道|分发能力|/about"
+        },
+        {
+            "type": "feature_grid",
+            "layout": "grid",
+            "enabled": true,
+            "sort_order": 30,
+            "title": "内容工厂的核心能力",
+            "subtitle": "围绕知识、生成、审核、分发与分析的完整能力面",
+            "body": "知识库与 RAG|结构化切片、向量索引与混合召回\n多模型接入|OpenAI 兼容接口与 Gemini 原生接口\n任务与队列|调度器与队列编排生成任务\n审核与发布|草稿、逐篇审核与发布闭环\n多站点分发|Agent / WordPress / 通用 API\n数据与 SEO|运营分析与结构化数据输出"
+        },
+        {
+            "type": "chart_band",
+            "layout": "single",
+            "enabled": true,
+            "sort_order": 40,
+            "title": "流水线阶段进度",
+            "subtitle": "流程示意，非真实运行指标",
+            "body": "选题规划|20%|标题库与关键词矩阵\n知识召回|40%|RAG 向量检索\n智能生成|60%|多模型编排\n审核发布|80%|事实与风险把关\n多端分发|100%|Agent / WordPress / API"
+        },
+        {
+            "type": "article_collection",
+            "layout": "single",
+            "enabled": true,
+            "sort_order": 50,
+            "title": "最新洞察",
+            "subtitle": "来自当前站点的最新文章",
+            "data_source": "latest",
+            "limit": 4
+        },
+        {
+            "type": "cta_band",
+            "layout": "single",
+            "enabled": true,
+            "sort_order": 60,
+            "title": "了解 AgentForge",
+            "body": "查看项目定位、能力与二次创建声明。",
+            "link_text": "关于 AgentForge",
+            "link_url": "/about"
+        }
+    ]
+}

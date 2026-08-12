@@ -1,0 +1,56 @@
+{
+    "id": "agentforge-dark",
+    "data_policy": {
+        "dynamic": [
+            "site settings",
+            "navigation categories",
+            "published articles",
+            "featured articles",
+            "hot articles",
+            "archive records",
+            "active lead forms",
+            "homepage builder modules"
+        ],
+        "static_theme_copy": [
+            "Agent pipeline stage labels",
+            "capability card descriptions",
+            "technology stack chips",
+            "about page copy"
+        ],
+        "demo_label": "流程示意"
+    },
+    "modules": {
+        "header": "sticky dark translucent navigation with mobile disclosure",
+        "footer": "dark open-source footer with secondary-creation attribution",
+        "home.hero": "AgentForge positioning plus Agent pipeline control visual",
+        "home.stack_strip": "technology stack chips based on real GEOFlow stack",
+        "home.pipeline": "five-stage Agent content pipeline visual (static theme copy)",
+        "home.capabilities": "capability grid based on current product surfaces",
+        "home.stats_band": "live counts from current view data (categories, articles, hot articles)",
+        "home.featured_articles": "featured articles from current view data",
+        "home.latest_articles": "latest published AgentForge articles",
+        "home.cta_band": "about and archive navigation band",
+        "home.search_results": "focused results state without marketing sections",
+        "category.article_card": "dark category resource card",
+        "article.hero": "article metadata and reading introduction",
+        "article.prose_shell": "rendered article HTML inside dark prose rules",
+        "article.related_articles": "related resource grid",
+        "article.sticky_ad": "existing article CTA contract",
+        "archive.overview_row": "year and month archive ledger",
+        "archive.article_card": "month archive article card",
+        "about.story": "AgentForge positioning, capabilities, stack and secondary-creation notice"
+    },
+    "unchanged_contracts": [
+        "public route names",
+        "SEO title, description, keywords, canonical URL and schema",
+        "rendered article HTML",
+        "category and article relationships",
+        "pagination",
+        "lead form CSRF and submission route",
+        "footer filing information"
+    ],
+    "runtime_assets": {
+        "css": "public/themes/agentforge-dark/theme.css",
+        "js": "public/themes/agentforge-dark/theme.js"
+    }
+}
