@@ -23,7 +23,7 @@ final class AdminWeb
 
     public static function siteName(): string
     {
-        return 'GEOFlow';
+        return (string) config('geoflow.site_name', config('app.name', 'AgentForge'));
     }
 
     public static function basePath(): string

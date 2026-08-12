@@ -38,7 +38,7 @@ return array_replace_recursive($base, [
             'title' => 'Notificações',
             'badge_new' => 'Atualização',
             'update_available' => 'Nova versão v:version disponível',
-            'update_desc' => 'Uma nova versão do GEOFlow está disponível no GitHub. Revise o changelog e faça backup do banco de dados e dos uploads antes de atualizar.',
+            'update_desc' => 'Uma nova versão do AgentForge está disponível no GitHub. Revise o changelog e faça backup do banco de dados e dos uploads antes de atualizar.',
             'up_to_date' => 'GEOFlow está atualizado',
             'no_update_desc' => 'Nenhuma versão mais nova do GitHub foi detectada.',
             'disabled' => 'Verificações de atualização desativadas',
@@ -578,7 +578,7 @@ return array_replace_recursive($base, [
         'not_found_desc' => 'O conteúdo solicitado não existe, foi removido ou o link não é mais válido.',
     ],
     'footer' => [
-        'copyright' => '© 2026 GEOFlow',
+        'copyright' => '© 2026 AgentForge',
         'version' => 'Versão :version',
         'author' => 'Autor: Yao Jingang',
         'author_x_profile' => 'Perfil X do autor',
@@ -1661,7 +1661,7 @@ return array_replace_recursive($base, [
             'save_failed' => 'Falha ao salvar CTAs',
             'saved' => 'CTAs fixos da página de detalhes do artigo atualizados com sucesso',
         ],
-        'system_name' => 'GEOFlow',
+        'system_name' => 'AgentForge',
     ],
     'theme_replication' => [
         'create_title' => 'Clonar Modelo',

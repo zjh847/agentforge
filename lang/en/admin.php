@@ -37,7 +37,7 @@ return [
             'title' => 'Notifications',
             'badge_new' => 'Update',
             'update_available' => 'New version v:version available',
-            'update_desc' => 'A newer GEOFlow release is available on GitHub. Review the changelog and back up your database and uploads before upgrading.',
+            'update_desc' => 'A newer AgentForge release is available on GitHub. Review the changelog and back up your database and uploads before upgrading.',
             'up_to_date' => 'GEOFlow is up to date',
             'no_update_desc' => 'No newer GitHub version was detected.',
             'disabled' => 'Update checks are disabled',
@@ -574,7 +574,7 @@ return [
         'not_found_desc' => 'The content you requested does not exist, was removed, or the link is no longer valid.',
     ],
     'footer' => [
-        'copyright' => '© 2026 GEOFlow',
+        'copyright' => '© 2026 AgentForge',
         'version' => 'Version :version',
         'author' => 'Author: Yao Jingang',
         'author_x_profile' => 'Author X Profile',
@@ -3675,7 +3675,7 @@ return [
             'save_failed' => 'Failed to save CTA ads',
             'saved' => 'Article detail sticky CTA ads updated successfully',
         ],
-        'system_name' => 'GEOFlow',
+        'system_name' => 'AgentForge',
     ],
     'theme_replication' => [
         'create_title' => 'Clone Template',

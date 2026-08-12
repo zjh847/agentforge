@@ -37,7 +37,7 @@ return [
             'title' => '通知消息',
             'badge_new' => '有更新',
             'update_available' => '发现新版本 v:version',
-            'update_desc' => 'GitHub 上已经有新的 GEOFlow 版本。建议先查看更新日志，备份数据库与上传文件后再升级。',
+            'update_desc' => 'GitHub 上已经有新的 AgentForge 版本。建议先查看更新日志，备份数据库与上传文件后再升级。',
             'up_to_date' => '当前已是最新版本',
             'no_update_desc' => '未检测到比当前版本更新的 GitHub 版本。',
             'disabled' => '更新检查已关闭',
@@ -574,7 +574,7 @@ return [
         'not_found_desc' => '你访问的内容不存在、已被删除，或链接已经失效。',
     ],
     'footer' => [
-        'copyright' => '© 2026 GEOFlow',
+        'copyright' => '© 2026 AgentForge',
         'version' => '版本 :version',
         'author' => '作者：姚金刚',
         'author_x_profile' => '作者X主页',
@@ -3687,7 +3687,7 @@ return [
             'save_failed' => 'CTA 广告保存失败',
             'saved' => '文章详情页悬浮 CTA 广告已更新',
         ],
-        'system_name' => 'GEOFlow',
+        'system_name' => 'AgentForge',
     ],
     'theme_replication' => [
         'create_title' => '一键复刻模板',
